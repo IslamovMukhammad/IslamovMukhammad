@@ -137,6 +137,9 @@
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **IslamovMuhammad** | wyattthecowguy22 | win 🥇 | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7k/8/8/6Q1/7R/4P1p1/2P5/6K1 b - - 15 53">Link</a> | Blitz |
+| fahim00076 | **IslamovMuhammad** | win 🥇 | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/5pp1/2ppb2p/1p6/4P3/1pPB2P1/rK3R1P/r1QR4 w - - 3 27">Link</a> | Blitz |
+| **IslamovMuhammad** | oxxyivanov | win 🥇 | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2p2QRp/p2p1k2/1p2p3/4P3/1P3r1q/P1P5/R5K1 b - - 4 25">Link</a> | Blitz |
 | honestcanadian | **IslamovMuhammad** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r5/pp3kpp/8/3p4/1b6/4P3/PPr2PPP/3RKB1R w K - 3 18">Link</a> | Bullet |
 | MickeWille | **IslamovMuhammad** | checkmated ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R1k2/5r2/5P2/4Pq2/5P2/pP6/P1P3Q1/1K6 b - - 2 42">Link</a> | Bullet |
 | **IslamovMuhammad** | Vogued | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4r3/R1Pk3p/8/8/8/5PK1/7P/8 b - - 4 53">Link</a> | Bullet |
@@ -144,9 +147,6 @@
 | **IslamovMuhammad** | RshamH | resigned ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2p1b1K1/2p1k3/8/8/7q/6p1/5q2 w - - 0 73">Link</a> | Bullet |
 | **IslamovMuhammad** | Gabrancic | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5B2/3R3p/6bk/N3p1p1/1P4P1/2P4P/4r3/2K5 b - - 9 43">Link</a> | Bullet |
 | kurikael | **IslamovMuhammad** | timevsinsufficient ⏸️ | 12/9/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/8/Pk6/R7/5K2/8 w - - 3 56">Link</a> | Bullet |
-| **IslamovMuhammad** | nomonjonrahimov | win 🥇 | 11/9/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7Q/R7/2N3pk/8/5P2/2r4p/7K/8 b - - 4 42">Link</a> | Rapid |
-| nomonjonrahimov | **IslamovMuhammad** | checkmated ❌ | 11/9/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2qr2k/pp2b1Qp/2pp3B/3Ppp1P/8/3P4/PP3PP1/R5K1 b - - 1 21">Link</a> | Rapid |
-| nomonjonrahimov | **IslamovMuhammad** | win 🥇 | 11/9/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/8/8/3k4/8/4K1q1 w - - 44 82">Link</a> | Rapid |
 
 <!--END_SECTION:chessStats-->
 - 🎮 Chess with me [here](https://chess.com/play/IslamovMuhammad)
