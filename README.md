@@ -137,6 +137,7 @@
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **IslamovMuhammad** | nomonjonrahimov | timeout ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3">Link</a> | Daily |
 | **IslamovMuhammad** | guspencio24 | win 🥇 | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1R6/6pk/7p/P1n2p2/8/3B3P/P4PP1/6K1 w - - 1 39">Link</a> | Blitz |
 | **IslamovMuhammad** | wyattthecowguy22 | win 🥇 | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7k/8/8/6Q1/7R/4P1p1/2P5/6K1 b - - 15 53">Link</a> | Blitz |
 | fahim00076 | **IslamovMuhammad** | win 🥇 | 9/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/5pp1/2ppb2p/1p6/4P3/1pPB2P1/rK3R1P/r1QR4 w - - 3 27">Link</a> | Blitz |
@@ -146,7 +147,6 @@
 | **IslamovMuhammad** | Vogued | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4r3/R1Pk3p/8/8/8/5PK1/7P/8 b - - 4 53">Link</a> | Bullet |
 | xzzzxzzzx | **IslamovMuhammad** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r1k2/1pR2pp1/3b3p/p3K3/3N4/4P3/PP3PbP/8 w - - 2 26">Link</a> | Bullet |
 | **IslamovMuhammad** | RshamH | resigned ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2p1b1K1/2p1k3/8/8/7q/6p1/5q2 w - - 0 73">Link</a> | Bullet |
-| **IslamovMuhammad** | Gabrancic | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5B2/3R3p/6bk/N3p1p1/1P4P1/2P4P/4r3/2K5 b - - 9 43">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 - 🎮 Chess with me [here](https://chess.com/play/IslamovMuhammad)
