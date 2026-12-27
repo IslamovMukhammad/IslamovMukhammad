@@ -22,6 +22,7 @@
 | Years | Where | What |
 |:---:|---|---|
 | **2025** | Udemy | The Complete Oracle SQL Certification Course |
+| **2023 – 2024** | Skillbox | Swift and SwiftUI |
 | **2021 – 2022** | PDP Academy | iOS development with Swift |
 | **2019 – 2023** | SamTUIT | Bachelor, Software Engineering |
 
