@@ -3,120 +3,97 @@
   <img src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/main/GIFapple.gif" >
 </p>
 
-
-<!-- <h2 align="center">Hello! Welcome to Mukhammad's Github page </h2> -->
-<p align="center"> 
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=56F7AD&width=435&lines=Hello!+Welcome+to+Mukhammad's+Github+page!..." />
 </p>
 
-
-
----
-
-
-<details>
- <summary><h2> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/about.png" width="37" /> Resume</h2></summary>
- 
- <details>
-  <summary><h4> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/academics.gif"  width="29"/> Academics</h4></summary>
-
-  <span><img src="https://img.shields.io/badge/BSE-SAMTUIT_SE'23-1877F2?style=for-the-badge"></span>
-  <span><img src="https://img.shields.io/badge/GPA-4.0/5.0-EFEEE9?style=for-the-badge"></span>
-  
-</details>
- <details>
-  <summary><h4> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/experience.gif"  width="29"/> Experience</h4></summary>
-
-
-
-</details>
-  
-<details>
-  <summary><h4> <img align="center" src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png"  width="29"/> Coding Handles</h4></summary>
-
-  [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://www.leetcode.com/muhammadislamov)
-  [![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com/profile/muhammadislamov)
-  [![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c)](https://auth.geeksforgeeks.org/user/IslamovMukhammad31/practice)
-  [![CodeChef](https://img.shields.io/badge/CodeChef-%23964B00.svg?style=for-the-badge&logo=CodeChef&logoColor=white)](https://www.codechef.com/users/IslamovMukhammad)
-  [![Hackerrank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/IslamovMukhammad31?hr_r=1)
-</details>
-
-
-<details>
-  <summary><h4> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/techstack.gif"  width="29"/> Tech Stack</h4></summary>
-
-  #### Languages
-   
-  ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-  ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) 
-  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-  ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-
-  #### Database
-  ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=Oracle&logoColor=white)
-  ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-  ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-  ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-
-  #### Tools
-  ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-  ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) 
-  ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) 
-  ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) 
-  ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-</details>
-
-<details>
-  <summary><h4> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/projects.gif"  width="29"/> Projects</h4></summary>
-
-  
-
-</details>
-
-</details>
+<p align="center"><b>I design and build small, calm apps for Telegram and macOS.</b><br>Namangan, Uzbekistan</p>
 
 ---
 
 <details>
-  <summary><h2> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/stats.gif"  width="32"/> Stats</h2></summary>
+<summary><h2><img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/about.png" width="37" alt=""> Resume</h2></summary>
 
-  ### Leetcode
-  <div align="center">
-  <a href="https://leetcode.com/Muhammadislamov">
-  <img height="316" src="https://leetcard.jacoblin.cool/Muhammadislamov?theme=dark&font=Ubuntu&cache=14400&ext=contest&sheets=https://gist.githubusercontent.com/Muhammadislamov/5e715e284c89cace8f5fa09f7fb930b8/raw/ec0be570f114124b1a2156a660d67baa0ab5639d/leetcode_stats_card.css" alt="Muhammad Islamov Leetcode Stats"/>
-  </a>
- </div>
-  
-  ### GitHub
-  <div align="center">
+<details>
+<summary><h4><img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/academics.gif" width="29" alt=""> Academics</h4></summary>
 
-   ![](https://github-readme-stats.vercel.app/api?username=IslamovMukhammad&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)<br/>
-   ![](https://github-readme-streak-stats.herokuapp.com/?user=IslamovMukhammad&theme=tokyonight&hide_border=false)<br/>
-   ![](https://github-readme-stats.vercel.app/api/top-langs/?username=IslamovMukhammad&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)<br/>
-   ![](https://github-readme-activity-graph.vercel.app/graph?username=IslamovMukhammad&theme=tokyo-night)
+![BSE](https://img.shields.io/badge/BSE-SAMTUIT_SE'23-1877F2?style=for-the-badge) ![GPA](https://img.shields.io/badge/GPA-4.0/5.0-EFEEE9?style=for-the-badge)
 
-  </div>
+Software Engineering at SamTUIT.
+
+</details>
+
+<details>
+<summary><h4><img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/experience.gif" width="29" alt=""> Experience</h4></summary>
+
+| Year | What I built |
+|:---:|---|
+| **2026** | Mavizat, a Telegram app used by 550+ people<br>Seven open-source Mac apps<br>Infinity Mall Portal: a website, a bot and an admin panel<br>Ramazon Kundaligi, a Ramadan diary in Telegram |
+| **2023** | A door lock that opens over Wi-Fi (NodeMCU and a servo motor)<br>First websites with Django |
+| **2022** | First iOS apps in Swift: feeds, a shop, sign-in, networking |
+
+</details>
+
+<details>
+<summary><h4><img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/techstack.gif" width="29" alt=""> Tech Stack</h4></summary>
+
+**Languages**
+
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
+
+**Frameworks**
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Preact](https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Telegram Mini Apps](https://img.shields.io/badge/Telegram%20Mini%20Apps-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge) ![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-9999FF?style=for-the-badge) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+
+</details>
+
+<details>
+<summary><h4><img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/projects.gif" width="29" alt=""> Projects</h4></summary>
+
+| Project | What it does |
+|---|---|
+| **[Mavizat](https://github.com/IslamovMukhammad/mavizat-showcase)** | A quiet dhikr counter inside Telegram |
+| **[Infinity Mall Portal](https://github.com/IslamovMukhammad/mall-portal)** | Find a store in the mall before you leave home. A demo: the mall is invented, the brief was real |
+| **[FarFocus](https://github.com/IslamovMukhammad/FarFocus)** | Gentle 20-20-20 eye breaks for your Mac |
+| **[SecondPad](https://github.com/IslamovMukhammad/SecondPad)** | An Android tablet as a second screen with a timer, tasks, Mac health and Spotify |
+| **[ExtraMouse](https://github.com/IslamovMukhammad/ExtraMouse)** | Trackpad gestures on the extra buttons of any mouse |
+| **[OptionTap](https://github.com/IslamovMukhammad/OptionTap)** | Double-tap ⌥ for clipboard history and recent screenshots |
+| **[TrackpadEdge](https://github.com/IslamovMukhammad/TrackpadEdge)** | Volume and brightness from the edges of your trackpad |
+| **[BarDeck](https://github.com/IslamovMukhammad/BarDeck)** | The Touch Bar as a live deck: Spotify, a timer and sliders |
+| **[AgentDot](https://github.com/IslamovMukhammad/AgentDot)** | A menu-bar dot for your Claude Code sessions |
+| **[Ramazon Kundaligi](https://github.com/IslamovMukhammad/ramadan-app-showcase)** | A Ramadan diary inside Telegram |
+
+<sub>The Mac apps are free and open source, for macOS 26 or later, built from source. AgentDot is not affiliated with Anthropic.</sub>
+
+</details>
+
 </details>
 
 ---
 
-<details>
-  <summary><h2> <img align ='center' src='https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGtqdDdwN2oyNWJ4czlncHBkamJxaHcxYmVmcXY3a3I3MjRmYjBrbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9ZQ/kmUvauX8TMWg0OsqKW/giphy.gif' width ='37' /> Socials</h2></summary>
+<a href="https://github.com/IslamovMukhammad/mavizat-showcase"><img src="images/mavizat.jpg" alt="Mavizat: a quiet dhikr counter inside Telegram" width="100%"></a>
 
-<div style="display: flex; flex-direction: column; justify-content: center; align-items: center; ">
-  <a href="https://github.com/IslamovMukhammad">
-    <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/Github.gif" width="70"/>
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-islamov-45783b22b/">
-    <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/Linkedin.gif" width="70"/>
-  </a>
-</div>
+**[Mavizat](https://github.com/IslamovMukhammad/mavizat-showcase)** · 498 people joined in the first two days, 550+ so far. [Open in Telegram](https://t.me/mavizat_bot)
 
-  
-</details>
+<a href="https://github.com/IslamovMukhammad/mall-portal"><img src="images/mall.jpg" alt="Infinity Mall Portal: find a store in the mall before you leave home" width="100%"></a>
+
+**[Infinity Mall Portal](https://github.com/IslamovMukhammad/mall-portal)** · A demo project. [Live demo](https://mall-portal-two.vercel.app) · [90-second video](https://youtu.be/phpTnw60TZ0)
+
+<a href="https://github.com/IslamovMukhammad?tab=repositories&language=swift"><img src="images/mac.jpg" alt="Seven Mac apps: small, free and open source" width="100%"></a>
+
+**[FarFocus](https://github.com/IslamovMukhammad/FarFocus)** · **[SecondPad](https://github.com/IslamovMukhammad/SecondPad)** · **[ExtraMouse](https://github.com/IslamovMukhammad/ExtraMouse)** · **[OptionTap](https://github.com/IslamovMukhammad/OptionTap)** · **[TrackpadEdge](https://github.com/IslamovMukhammad/TrackpadEdge)** · **[BarDeck](https://github.com/IslamovMukhammad/BarDeck)** · **[AgentDot](https://github.com/IslamovMukhammad/AgentDot)**
+
+<a href="https://github.com/IslamovMukhammad/ramadan-app-showcase"><img src="images/ramazon.jpg" alt="Ramazon Kundaligi: a Ramadan diary inside Telegram" width="100%"></a>
+
+**[Ramazon Kundaligi](https://github.com/IslamovMukhammad/ramadan-app-showcase)** · Prayer times, a daily diary and a fasting tracker. [Open in Telegram](https://t.me/Ramazonkundaligi_robot)
 
 ---
 
@@ -154,82 +131,6 @@
 </div>
   
 </details>
-
----
-
-<details>
-  <summary><h2> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/music.gif"  width="29"/> Spotify </h2></summary>
-
-  <div>
-<h1>
-  i really like music :headphones:
-</h1>
-
-
- <img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31ziehm6apuzanaqu7v5y7ruzdsy&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=true">
-
-
-
-  <a href="https://data-card-for-spotify.herokuapp.com/card?user_id=31ziehm6apuzanaqu7v5y7ruzdsy">
-      <img src="https://data-card-for-spotify.herokuapp.com/api/card?user_id=31ziehm6apuzanaqu7v5y7ruzdsy" alt="Data Card for Spotify">
-    </a>
-
-    
-  </div>
-
-</datails>
-
-</details>
-
----
-
-<details>
-  <summary><h2> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/youtube.gif"  width="29"/> YouTube </h2></summary>
-<div>
-  <table>
-  <tr>
-    <td>
-  
-  ![Youtube channel stats](https://youtube-stats-card.vercel.app/api?channelid=UCDz_2M7ioJ_Cs85_PrSacpw&theme=dark)  
-    </td>
-  
-  <td>
-  
-  ![Youtube channel stats](https://youtube-stats-card.vercel.app/api?channelid=UC6gSajTATNp4EBujVW1MuYg&theme=dark)
-  </td>
-  </tr>
-   <tr>
-    <td colspan="2">
-
-
-<!-- BEGIN YOUTUBE-CARDS -->
-[![многие не понимают, что скрывается за всей этой красивой картинкой 😕 #developer #coder](https://ytcards.demolab.com/?id=5Tmj8x0CN8M&title=%D0%BC%D0%BD%D0%BE%D0%B3%D0%B8%D0%B5+%D0%BD%D0%B5+%D0%BF%D0%BE%D0%BD%D0%B8%D0%BC%D0%B0%D1%8E%D1%82%2C+%D1%87%D1%82%D0%BE+%D1%81%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%B5%D1%82%D1%81%D1%8F+%D0%B7%D0%B0+%D0%B2%D1%81%D0%B5%D0%B9+%D1%8D%D1%82%D0%BE%D0%B9+%D0%BA%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%BE%D0%B9+%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%BE%D0%B9+%F0%9F%98%95+%23developer+%23coder&lang=en&timestamp=1722484804&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "многие не понимают, что скрывается за всей этой красивой картинкой 😕 #developer #coder")](https://www.youtube.com/shorts/5Tmj8x0CN8M)
-[![Дедлайн завтра, а у тебя ничего не готово 🥲 #developermemes #coding #programming #programmer](https://ytcards.demolab.com/?id=UTXRLaOgtTo&title=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0%2C+%D0%B0+%D1%83+%D1%82%D0%B5%D0%B1%D1%8F+%D0%BD%D0%B8%D1%87%D0%B5%D0%B3%D0%BE+%D0%BD%D0%B5+%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BE+%F0%9F%A5%B2+%23developermemes+%23coding+%23programming+%23programmer&lang=en&timestamp=1722438464&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Дедлайн завтра, а у тебя ничего не готово 🥲 #developermemes #coding #programming #programmer")](https://www.youtube.com/shorts/UTXRLaOgtTo)
-[![GitHub Profilida Spotify Treklarini Ko’rsatish /  GitHub 2024](https://ytcards.demolab.com/?id=YngUMY9h1YQ&title=GitHub+Profilida+Spotify+Treklarini+Ko%E2%80%99rsatish+%2F++GitHub+2024&lang=en&timestamp=1722413558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "GitHub Profilida Spotify Treklarini Ko’rsatish /  GitHub 2024")](https://www.youtube.com/watch?v=YngUMY9h1YQ)
-[![Hey Google 🥲             #developermemes](https://ytcards.demolab.com/?id=aIQ9xpnturs&title=Hey+Google+%F0%9F%A5%B2+++++++++++++%23developermemes&lang=en&timestamp=1721829540&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Hey Google 🥲             #developermemes")](https://www.youtube.com/shorts/aIQ9xpnturs)
-[![Me and bro: 😁  #coding #developer #memes #developermemes](https://ytcards.demolab.com/?id=XudXBgCAbOg&title=Me+and+bro%3A+%F0%9F%98%81++%23coding+%23developer+%23memes+%23developermemes&lang=en&timestamp=1721575784&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Me and bro: 😁  #coding #developer #memes #developermemes")](https://www.youtube.com/shorts/XudXBgCAbOg)
-[![Make Your Desktop Look Clean and Professional (Simple and Easy) 2024](https://ytcards.demolab.com/?id=Lwn7N4ftXGU&title=Make+Your+Desktop+Look+Clean+and+Professional+%28Simple+and+Easy%29+2024&lang=en&timestamp=1719507617&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Make Your Desktop Look Clean and Professional (Simple and Easy) 2024")](https://www.youtube.com/watch?v=Lwn7N4ftXGU)
-<!-- END YOUTUBE-CARDS -->
-  </td>
-  </table>
-
-<a href="https://www.youtube.com/@InfiniTWO_?sub_confirmation=1"><img src="https://custom-icon-badges.demolab.com/badge/-Subscribe-red?style=for-the-badge&logo=video&logoColor=white"/></a>
-</div>
-  
-</details>
-
----
-
-<details>
-<summary><h2> <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/Contact.gif"  width="37"/> Contact Me</h2></summary>
-<p> 
- <i>You can reach out to me via</i> 
-&nbsp;<a href="mailto:contact.mukhammadmnnm1@gmail.com">
-     <img align="center" src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/readME/icons/Gmail.gif"  width="100"/>
- </a>
-</p>
-</details>
-
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer"/>
