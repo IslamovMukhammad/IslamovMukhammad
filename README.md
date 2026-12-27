@@ -1,10 +1,6 @@
 
 <p align="center">
-  <img src="images/banner.webp" alt="Muhammad Islamov, apps for Telegram and macOS: his app screens slowly scroll by" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=56F7AD&width=435&lines=Hello!+Welcome+to+Mukhammad's+Github+page!..." />
+  <img src="images/banner.svg" alt="Muhammad Islamov. Apps for Telegram and macOS. Screens of his apps slowly scroll by." width="100%">
 </p>
 
 <p align="center"><b>I design and build small, calm apps for Telegram and macOS.</b><br>Namangan, Uzbekistan</p>
