@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/IslamovMukhammad/IslamovMukhammad/blob/main/GIFapple.gif" >
+  <img src="images/banner.webp" alt="Muhammad Islamov, apps for Telegram and macOS: his app screens slowly scroll by" width="100%">
 </p>
 
 <p align="center">
@@ -19,7 +19,13 @@
 
 ![BSE](https://img.shields.io/badge/BSE-SAMTUIT_SE'23-1877F2?style=for-the-badge) ![GPA](https://img.shields.io/badge/GPA-4.0/5.0-EFEEE9?style=for-the-badge)
 
-Software Engineering at SamTUIT.
+| Years | Where | What |
+|:---:|---|---|
+| **2025** | Udemy | The Complete Oracle SQL Certification Course |
+| **2021 – 2022** | PDP Academy | iOS development with Swift |
+| **2019 – 2023** | SamTUIT | Bachelor, Software Engineering |
+
+**Languages** · Uzbek (native), Russian (B2), English (B1)
 
 </details>
 
