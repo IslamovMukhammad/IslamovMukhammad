@@ -31,7 +31,7 @@
 
 | Year | What I built |
 |:---:|---|
-| **2026** | Mavizat, a Telegram app used by 550+ people<br>Seven open-source Mac apps<br>Infinity Mall Portal: a website, a bot and an admin panel<br>Ramazon Kundaligi, a Ramadan diary in Telegram |
+| **2026** | Mavizat, a Telegram app used by 900+ people<br>Seven open-source Mac apps<br>Infinity Mall Portal: a website, a bot and an admin panel<br>Ramazon Kundaligi, a Ramadan diary in Telegram |
 | **2023** | A door lock that opens over Wi-Fi (NodeMCU and a servo motor)<br>First websites with Django |
 | **2022** | First iOS apps in Swift: feeds, a shop, sign-in, networking |
 
@@ -84,7 +84,7 @@
 
 <a href="https://github.com/IslamovMukhammad/mavizat-showcase"><img src="images/mavizat.jpg" alt="Mavizat: a quiet dhikr counter inside Telegram" width="100%"></a>
 
-**[Mavizat](https://github.com/IslamovMukhammad/mavizat-showcase)** · 498 people joined in the first two days, 550+ so far. [Open in Telegram](https://t.me/mavizat_bot)
+**[Mavizat](https://github.com/IslamovMukhammad/mavizat-showcase)** · 498 people joined in the first two days, 900+ so far. [Open in Telegram](https://t.me/mavizat_bot)
 
 <a href="https://github.com/IslamovMukhammad/mall-portal"><img src="images/mall.jpg" alt="Infinity Mall Portal: find a store in the mall before you leave home" width="100%"></a>
 
